@@ -1,0 +1,25 @@
+/* Gestión Academia de Idiomas — admin mínimo */
+.gai-admin-wrap .gai-muted {
+	color: #646970;
+	font-size: 12px;
+}
+
+.gai-admin-wrap .gai-card-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+	gap: 12px;
+	margin-top: 16px;
+}
+
+.gai-admin-wrap .gai-stat-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 12px 14px;
+}
+
+.gai-admin-wrap .gai-stat-card strong {
+	display: block;
+	font-size: 22px;
+	line-height: 1.2;
+}
