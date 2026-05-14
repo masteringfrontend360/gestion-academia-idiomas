@@ -1,0 +1,452 @@
+/**
+ * Estilos del área de administración del plugin Academia Idiomas Manager.
+ */
+
+.aim-wrap .aim-cards {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+	margin: 20px 0;
+}
+
+.aim-wrap .aim-card {
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	border-radius: 4px;
+	padding: 16px 20px;
+	min-width: 160px;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.aim-wrap .aim-card__num {
+	font-size: 28px;
+	font-weight: 600;
+	margin: 8px 0 0;
+}
+
+.aim-wrap .aim-weekly {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 16px;
+	margin-top: 16px;
+}
+
+.aim-wrap .aim-day {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	padding: 12px 14px;
+	border-radius: 4px;
+}
+
+.aim-wrap .aim-slot-list {
+	margin: 0;
+	padding-left: 18px;
+}
+
+.aim-wrap .aim-filters {
+	margin: 12px 0 20px;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.aim-wrap .aim-form {
+	max-width: 800px;
+}
+
+.aim-wrap .aim-swatch {
+	display: inline-block;
+	width: 22px;
+	height: 22px;
+	border-radius: 4px;
+	border: 1px solid #949494;
+	vertical-align: middle;
+}
+
+.aim-wrap .aim-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	background: #f0f0f1;
+	font-size: 12px;
+}
+
+.aim-wrap .aim-badge-full {
+	background: #fcf0e3;
+	color: #8a4b12;
+}
+
+.aim-wrap .aim-link-danger {
+	color: #b32d2e;
+}
+
+.aim-wrap .aim-horarios-grid {
+	max-height: 280px;
+	overflow: auto;
+	border: 1px solid #dcdcde;
+	padding: 8px 12px;
+	background: #fff;
+}
+
+.aim-private-form textarea {
+	max-width: 100%;
+}
+
+.aim-wrap .aim-two-col {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+	gap: 24px 32px;
+	margin-top: 16px;
+}
+
+.aim-wrap .aim-two-col .aim-col h2 {
+	margin-top: 0;
+}
+
+.aim-wrap .aim-two-col .page-title-action {
+	margin-left: 8px;
+	vertical-align: middle;
+}
+
+@media (max-width: 782px) {
+	.aim-wrap .aim-filters select,
+	.aim-wrap .aim-filters input[type="search"] {
+		max-width: 100%;
+	}
+}
+
+/* Panel principal (blanco y negro) */
+.aim-wrap.aim-dash {
+	max-width: 1200px;
+}
+
+.aim-dash__header {
+	margin-bottom: 28px;
+	padding-bottom: 20px;
+	border-bottom: 1px solid #1a1a1a;
+}
+
+.aim-dash__title {
+	font-size: 1.75rem;
+	font-weight: 600;
+	letter-spacing: -0.02em;
+	margin: 0 0 6px;
+	color: #0a0a0a;
+}
+
+.aim-dash__subtitle {
+	margin: 0;
+	font-size: 14px;
+	color: #4a4a4a;
+}
+
+.aim-dash__stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+	gap: 1px;
+	background: #1a1a1a;
+	border: 1px solid #1a1a1a;
+	margin: 0 0 28px;
+}
+
+.aim-dash-stat {
+	background: #fafafa;
+	padding: 18px 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	min-height: 110px;
+}
+
+.aim-dash-stat__label {
+	font-size: 11px;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: #555;
+	font-weight: 600;
+}
+
+.aim-dash-stat__value {
+	font-size: 2rem;
+	font-weight: 600;
+	line-height: 1.1;
+	color: #0a0a0a;
+}
+
+.aim-dash-stat__hint {
+	font-size: 11px;
+	color: #666;
+	line-height: 1.35;
+	margin-top: auto;
+}
+
+.aim-dash__actions {
+	margin-bottom: 32px;
+}
+
+.aim-dash__section-title {
+	font-size: 1.1rem;
+	font-weight: 600;
+	margin: 0 0 16px;
+	color: #0a0a0a;
+	letter-spacing: -0.01em;
+}
+
+.aim-dash__empty {
+	color: #555;
+}
+
+.aim-dash__section--cal {
+	margin-top: 8px;
+}
+
+.aim-wrap.aim-dash .aim-cal {
+	max-width: 100%;
+}
+
+/* Calendario mensual (panel y horarios) */
+.aim-wrap .aim-cal {
+	margin: 16px 0 28px;
+}
+
+.aim-cal__nav {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	flex-wrap: wrap;
+	margin-bottom: 12px;
+}
+
+.aim-cal__title {
+	margin: 0;
+	font-size: 1.15rem;
+	flex: 1;
+	text-align: center;
+}
+
+.aim-cal__weekdays {
+	display: grid;
+	grid-template-columns: repeat(7, 1fr);
+	gap: 2px;
+	margin-bottom: 4px;
+}
+
+.aim-cal__wd {
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #555;
+	text-align: center;
+	padding: 4px 2px;
+}
+
+.aim-cal__grid {
+	display: grid;
+	grid-template-columns: repeat(7, 1fr);
+	gap: 2px;
+	background: #1a1a1a;
+	padding: 2px;
+}
+
+.aim-cal__cell {
+	min-height: 96px;
+	background: #fff;
+	padding: 6px 5px 5px;
+	font-size: 11px;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.aim-cal__cell--muted {
+	background: #f3f3f3;
+	color: #888;
+}
+
+.aim-cal__cell--closed {
+	background: #ececec;
+	border-left: 4px solid #1a1a1a;
+}
+
+.aim-cal__daynum {
+	font-weight: 700;
+	color: #111;
+	font-size: 12px;
+	line-height: 1.2;
+}
+
+.aim-cal__cell--muted .aim-cal__daynum {
+	color: #999;
+}
+
+.aim-cal__closed-label {
+	font-size: 10px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.03em;
+	color: #333;
+}
+
+.aim-cal__closed-title {
+	font-size: 11px;
+	color: #444;
+	line-height: 1.3;
+}
+
+.aim-cal__empty {
+	color: #aaa;
+	margin-top: auto;
+}
+
+.aim-cal__chips {
+	display: flex;
+	flex-direction: column;
+	gap: 3px;
+	margin-top: 2px;
+	overflow: hidden;
+	flex: 1;
+}
+
+.aim-cal__chip {
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 4px;
+	font-size: 10px;
+	line-height: 1.25;
+	padding: 3px 4px 3px 6px;
+	border-left: 4px solid #9a9a9a;
+	background: #f6f7f7;
+	min-width: 0;
+}
+
+.aim-cal__chip-code {
+	font-weight: 600;
+	color: #111;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.aim-cal__chip-time {
+	font-variant-numeric: tabular-nums;
+	color: #555;
+	flex-shrink: 0;
+}
+
+.aim-cal-admin {
+	margin-top: 28px;
+	padding-top: 20px;
+	border-top: 1px solid #c3c4c7;
+}
+
+.aim-cal-admin__checks {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 16px;
+	margin-top: 8px;
+}
+
+.aim-form--inline-row > p {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: 12px 20px;
+}
+
+.aim-form--inline-row > p label {
+	display: inline-flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+@media (max-width: 960px) {
+	.aim-cal__cell {
+		min-height: 72px;
+		font-size: 10px;
+	}
+
+	.aim-cal__chip-time {
+		display: none;
+	}
+}
+
+.aim-weekly--mono {
+	margin-top: 8px;
+}
+
+.aim-day--mono {
+	background: #fff;
+	border: 1px solid #1a1a1a;
+	padding: 14px 16px;
+	border-radius: 0;
+}
+
+.aim-day--mono h3 {
+	margin: 0 0 12px;
+	font-size: 12px;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	color: #333;
+	font-weight: 600;
+}
+
+.aim-slot-list__item {
+	list-style: none;
+	margin-left: 0;
+	padding: 8px 0;
+	border-top: 1px solid #e8e8e8;
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+
+.aim-slot-list__item:first-child {
+	border-top: 0;
+	padding-top: 0;
+}
+
+.aim-slot-list__time {
+	font-weight: 600;
+	color: #0a0a0a;
+	font-size: 13px;
+}
+
+.aim-slot-list__meta {
+	font-size: 12px;
+	color: #444;
+}
+
+.aim-weekly--mono .aim-slot-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+/* Idiomas/niveles y cursos/aulas unificados */
+.aim-two-col--unified .aim-inline-form {
+	margin: 16px 0 20px;
+	padding: 16px 18px;
+	border: 1px solid #c3c4c7;
+	background: #f6f7f7;
+}
+
+.aim-inline-form__title {
+	margin: 0 0 12px;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.aim-form--compact .form-table th {
+	width: 140px;
+	padding-top: 8px;
+	padding-bottom: 8px;
+}
+
+.aim-form--compact .form-table td {
+	padding-top: 8px;
+	padding-bottom: 8px;
+}
